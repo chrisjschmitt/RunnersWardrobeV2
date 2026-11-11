@@ -25,3 +25,11 @@ coverage/
 
 # PWA generated files (will be regenerated on build)
 dev-dist/
+
+# AI agent config — can hold secrets in plaintext (Apiiro/GitGuardian, Nov 2026).
+# Claude Code's "don't ask again" writes approved commands verbatim into
+# .claude/settings.local.json. Shared config stays tracked; the rest never ships.
+.claude/*
+!.claude/launch.json
+!.claude/settings.json
+.codex/
