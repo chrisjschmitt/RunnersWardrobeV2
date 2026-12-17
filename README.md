@@ -2,7 +2,7 @@
 
 A Progressive Web App (PWA) that recommends what to wear for outdoor activities based on current weather conditions, your personal history, and comfort feedback.
 
-**Live App:** [gettrailkit.app](https://gettrailkit.app)
+**Live App:** [runners-wardrobe-v2.vercel.app](https://runners-wardrobe-v2.vercel.app)
 
 ## Features
 
