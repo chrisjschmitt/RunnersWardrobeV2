@@ -33,3 +33,6 @@ dev-dist/
 !.claude/launch.json
 !.claude/settings.json
 .codex/
+
+# Numbers workbooks — often personal exports (usage data); keep off GitHub
+*.numbers
